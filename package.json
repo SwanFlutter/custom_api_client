@@ -8,6 +8,14 @@
     "name": "SajjadKarimi"
   },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SwanFlutter/custom_api_client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SwanFlutter/custom_api_client/issues"
+  },
+  "homepage": "https://github.com/SwanFlutter/custom_api_client#readme",
   "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.85.0"
